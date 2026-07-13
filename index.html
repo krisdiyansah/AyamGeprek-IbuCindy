@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayam Geprek Ibu Cindy - Pedas Nagih & Higienis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="auth-screen">
+        <div class="auth-box">
+            <h2>Geprek Ibu Cindy</h2>
+            <p>Silahkan masuk atau mendaftar untuk mulai memesan</p>
+            
+            <div class="auth-tabs">
+                <div class="auth-tab active" id="tab-login" onclick="switchAuthMode('login')">Masuk</div>
+                <div class="auth-tab" id="tab-register" onclick="switchAuthMode('register')">Daftar Akun</div>
+            </div>
+
+            <form id="auth-form" onsubmit="handleAuthSubmit(event)">
+                <div class="form-group" id="group-name" style="display: none;">
+                    <label for="auth-name">Nama Lengkap</label>
+                    <input type="text" id="auth-name" placeholder="Masukkan nama Anda">
+                </div>
+                <div class="form-group">
+                    <label for="auth-email">Alamat Email / Nomor HP</label>
+                    <input type="text" id="auth-email" placeholder="budi@mail.com / 0812..." required>
+                </div>
+                <div class="form-group">
+                    <label for="auth-password">Kata Sandi</label>
+                    <input type="password" id="auth-password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="auth-btn" id="btn-submit-text">MASUK SEKARANG</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div id="shop-screen">
+        <header>
+            <div class="brand-logo">Geprek<span>IbuCindy</span></div>
+            <button class="cart-btn" id="btn-open-cart">
+                Keranjang <span id="cart-badge">0</span>
+            </button>
+        </header>
+
+        <div class="info-strip">
+            📍 Lokasi Toko: <a href="https://maps.google.com/?q=Penggilingan+Cakung+Jakarta+Timur" target="_blank">Penggilingan, Cakung (Klik ke Peta)</a> | 
+            📞 WhatsApp: <a href="https://wa.me/6287722588201" target="_blank">6287722588201 (Klik Chat)</a>
+        </div>
+
+        <section class="hero">
+            <h1>Pedasnya Nampol, Krispinya Mantap!</h1>
+            <p>Ulekan cabai segar asli pilihan langsung di atas cobek dengan racikan bumbu rahasia Ibu Cindy. Menjamin kepuasan lidah Anda!</p>
+        </section>
+
+        <main>
+            <div class="title-section">
+                <h2>Menu Terlaris</h2>
+            </div>
+            
+            <div class="grid-menu" id="menu-container">
+                </div>
+        </main>
+
+        <div class="cart-sidebar" id="cart-sidebar">
+            <div class="cart-header">
+                <h3>Keranjang Belanja</h3>
+                <button class="btn-close-cart" id="btn-close-cart">×</button>
+            </div>
+            <div class="cart-items" id="cart-items-container">
+                </div>
+            <div class="cart-footer">
+                <div class="total-box">
+                    <span>Total Belanja:</span>
+                    <span id="text-total-price">Rp 0</span>
+                </div>
+                <button class="btn-whatsapp-checkout" onclick="checkoutToWhatsApp()">
+                    Kirim Pesanan Langsung via WhatsApp
+                </button>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>Ayam Geprek Ibu Cindy - Kuliner Lokal Terbaik</strong></p>
+            <p>📍 Lokasi Fisik: <a href="https://maps.google.com/?q=Penggilingan+Cakung+Jakarta+Timur" target="_blank">Jl. Raya Penggilingan, Kec. Cakung, Kota Jakarta Timur</a></p>
+            <p>📱 Hubungi Kami: <a href="https://wa.me/6287722588201" class="wa-link" target="_blank">087722588201</a></p>
+            <p style="margin-top: 20px; font-size: 11px; color: #7f8c8d;">© 2026 Ayam Geprek Ibu Cindy. Semua Hak Dilindungi.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
